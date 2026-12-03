@@ -1,15 +1,8 @@
-# Student Depression Data Analysis
-
-### Dashboard Link : https://app.powerbi.com/groups/me/reports/384d017e-e935-44dc-9e7d-1626c1a36de1/ReportSection
+#  Student Wellbeing Dashboard (SQL + Tableau)
 
 ## Problem Statement
 
-This dashboard helps the airlines understand their customers better. It helps the airlines know if their customers are satisfied with their services. Through different ratings, they get to know their improvement area, & thus they can improve their services by identifying these area. It also lets them know the average delay & departure time, thus since by using this dashboard they have identified this problem, they can further work on factors responsible for these unwanted delays.
-
-Since, number of neutral/dissatisfied customers (almost 57 %) are more than satisfied customers (around 43 %), thus in all they must work on improving their services. 
-
-Also since average delay in arrival & departure both is 15 minutes, thus they must try to reduce it.
-
+Sleep, study habits, academic pressure and financial stress all affect student wellbeing, but they are rarely looked at together. This dashboard shows how student counts vary across these factors, so we can spot at-risk groups and support them earlier.
 
 ### Steps followed 
 
@@ -120,3 +113,4 @@ Also since average delay in arrival & departure both is 15 minutes, thus they mu
 <img width="1517" height="952" alt="sh" src="https://github.com/user-attachments/assets/ad9ed846-85d2-4f02-bb8f-50af27bf3ce5" />
 - Step 12 : Creating the Student Count Analysis Dashboard
 <img width="1511" height="967" alt="dash" src="https://github.com/user-attachments/assets/2b7979db-44c6-46e5-8054-863b0bf79cab" />
+- Step 13 : Publish Report using Tableau Cloud 
